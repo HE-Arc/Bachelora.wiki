@@ -1,10 +1,26 @@
 # Objectifs primaires
 ## Compte enseignant
+L'application permet au enseignant de s'enregistrer et de se connecter en tant qu'enseignant.
+
 ## Saisi de travaux de diplôme
+Chaque enseignant a la possibilité de saisir des travaux de diplôme.
+Les informations à saisir sont les suivantes:
+* Le nom (titre),
+* La description,
+* Les tags associés.
+
 ## CRUD sur les travaux de diplôme
+Les enseignants doivent pouvoir afficher le détail, ajouter, modifier et supprimer un travail de diplôme.
+
 ## Affichage de la liste des travaux de diplôme
+L'application permet aux utilisateurs d'afficher la liste des travaux de tous les travaux de diplôme saisi par tous les enseignants.
 
 # Objectifs secondaires
 ## Compte étudiant
-## Liste des travaux de diplôme choisies par l'étudiant
-## Affichage de la liste des travaux de diplôme triés par tag
+L'application permet au enseignant de s'enregistrer et de se connecter en tant qu'étudiant.
+
+## Liste des travaux de diplôme choisies par l'enseignant
+L'application permet aux utilisateurs d'afficher la liste des travaux de tous les travaux de diplôme saisi par tous les enseignants.
+
+## Affichage de la liste des travaux de diplôme filtré par tag
+L'étudiant doit pouvoir filtrer la liste de travaux en fonction des tags choisis.
