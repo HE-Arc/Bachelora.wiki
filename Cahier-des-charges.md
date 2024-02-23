@@ -14,4 +14,5 @@ Bachelora est une application web permettant à des enseignants de saisir des tr
 * Affichage de la liste des travaux de diplôme triés par tag
 
 # Technologies utilisées
-Django 
+* Django 
+* VueJS
