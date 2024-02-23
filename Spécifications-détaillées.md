@@ -14,6 +14,10 @@ Les enseignants doivent pouvoir afficher le détail, ajouter, modifier et suppri
 
 ## Affichage de la liste des travaux de diplôme
 L'application permet aux utilisateurs d'afficher la liste des travaux de tous les travaux de diplôme saisi par tous les enseignants.
+Les informations affichées sont :
+* Le nom (titre),
+* La description,
+* L'enseignant qui l'a saisi
 
 # Objectifs secondaires
 ## Compte étudiant
