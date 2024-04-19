@@ -29,3 +29,7 @@ L'application permet aux utilisateurs d'afficher la liste de tous les travaux de
 
 ## Affichage de la liste des travaux de diplôme filtré par tag
 L'étudiant doit pouvoir filtrer la liste de travaux en fonction des tags choisis.
+
+# Objectifs tertiaires
+## Choix de Bachelors par les étudiants
+L'étudiant doit pouvoir choisir 1 ou plusieurs Bachelors dans la liste qui lui est affiché 
