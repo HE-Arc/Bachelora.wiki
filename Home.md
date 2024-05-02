@@ -10,9 +10,8 @@ Welcome to the Bachelora wiki!
 - [Modèle de base de données](Modèle-de-base-de-données)
 
 # Réalisation
-- [Rendu intermédiare]()
 - [Routes & permissions](Routes-&-permissions)
+- [Déploiement](Déploiement)
 
 # Documentations
-- [Sources et attributions]()
 - [Présentation]()
