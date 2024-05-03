@@ -9,7 +9,7 @@ Welcome to the Bachelora wiki!
 - [Maquettes](Maquettes)
 - [Modèle de base de données](Modèle-de-base-de-données)
 
-# Réalisation
+# Manuel dev
 - [Routes & permissions](Routes-&-permissions)
 - [Déploiement](Déploiement)
 - [Variables d'environnement](Variables-d'environnement)
