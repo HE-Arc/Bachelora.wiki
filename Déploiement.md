@@ -29,7 +29,22 @@ Capistrano est un outil populaire utilisé pour automatiser le déploiement d'ap
      
 5. **Construction de l'application Vue.js** : Si l'application utilise Vue.js, Capistrano construit l'application en exécutant les commandes nécessaires pour installer les dépendances et construire les fichiers statiques.
     
-6. **Redémarrage du serveur Gunicorn** : Capistrano redémarre le serveur Gunicorn pour charger la nouvelle version de l'application.
+6. **Redémarrage du serveur Gunicorn** : Capistrano redémarre le serveur Gunicorn pour charger la nouvelle version de l'application. Pour ce faire, nous avons utilisé le script suivant qui kill tous les process de Gunicorn et qui le restart juste après, ce qui permet de forcer son redémarrage.
+
+``` bash
+# Trouver les ID des processus Gunicorn
+PIDS=$(pgrep gunicorn)
+
+# Si des processus Gunicorn sont en cours d'ex  cution
+if [ -n "$PIDS" ]; then
+    # Tuer les processus Gunicorn
+    kill -9 $PIDS
+fi
+
+sudo systemctl restart gunicorn
+
+echo "Gunicorn restart done."
+```
     
 7. **Migration de la base de données** : Capistrano exécute les migrations de base de données pour mettre à jour le schéma de la base de données avec les changements éventuels dans le code.
 
